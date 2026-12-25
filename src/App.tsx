@@ -1,5 +1,5 @@
 import "./index.css";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, Navigate } from "react-router-dom";
 import { useLocation } from "react-router-dom";
 import { ProtectedRoute } from "./routes/ProtectedRoute";
 import Sidebar from "./components/Sidebar";
@@ -54,31 +54,33 @@ function App() {
     <Routes>
      <Route path="/" element={<Login />} />
      <Route element={<ProtectedRoute />}>
-     <Route path="/dashboard" element={<Dashboard />} />
-     <Route path="/policy-management" element={<PolicyPage />} />
-     <Route path="/requests/dashboard" element={<Request />} />
-     <Route path="/details/:id" element={<RequestReview />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/policy-management" element={<PolicyPage />} />
+        <Route path="/requests/dashboard" element={<Request />} />
+        <Route path="/details/:id" element={<RequestReview />} />
 
-     <Route path="/user-management" element={<UserManagement />} />
-     <Route path="/role-management" element={<ManageRoles />} />
-     <Route path="/create-policy" element={<CreatePolicy />} />
-     <Route path="/create-trigger" element={<CreateTrigger />} />
-     <Route path="/create-template" element={<CreateTemplate />} />
-     <Route path="/upgrade-setup" element={<UpgradeSetup />} />
-     <Route path="/audit" element={<AuditTrail />} />
-     <Route path="/notifications" element={<AlertsAndNotifications />} />
-     <Route path="/instant-notification" element={<InstantNotification />} />
-     <Route path="/instant-message" element={<InstantNotificationMessage />} />
-     <Route path="/channelsetting/:id" element={<ChannelSettings />} />
-     <Route path="/templates/:id" element={<TemplateDetails version="2.0" />} />
+        <Route path="/user-management" element={<UserManagement />} />
+        <Route path="/role-management" element={<ManageRoles />} />
+        <Route path="/create-policy" element={<CreatePolicy />} />
+        <Route path="/create-trigger" element={<CreateTrigger />} />
+        <Route path="/create-template" element={<CreateTemplate />} />
+        <Route path="/upgrade-setup" element={<UpgradeSetup />} />
+        <Route path="/audit" element={<AuditTrail />} />
+        <Route path="/notifications" element={<AlertsAndNotifications />} />
+        <Route path="/instant-notification" element={<InstantNotification />} />
+        <Route path="/instant-message" element={<InstantNotificationMessage />} />
+        <Route path="/channelsetting/:id" element={<ChannelSettings />} />
+        <Route path="/templates/:id" element={<TemplateDetails version="2.0" />} />
+
+        <Route path="/client-management" element={<ClientDashboard />} />
+        <Route path="/clients/:id" element={<ClientDetailsPage />} />
+        <Route path="/clients/new" element={<ClientFormPage />} />
+        <Route path="/clients/:id/edit" element={<ClientFormPage />} />
+        <Route path="/edit-client/:id" element={<EditClientDetails />} />
+        <Route path="/reports" element={<ReportsAnalytics />} />
+
+        <Route path="*" element={<Navigate to="/" replace />} />
      </Route>
-
-     <Route path="/client-management" element={<ClientDashboard />} />
-     <Route path="/clients/:id" element={<ClientDetailsPage />} />
-     <Route path="/clients/new" element={<ClientFormPage />} />
-     <Route path="/clients/:id/edit" element={<ClientFormPage />} />
-     <Route path="/edit-client/:id" element={<EditClientDetails />} />
-     <Route path="/reports" element={<ReportsAnalytics />} />
     </Routes>
    </main>
   </div>

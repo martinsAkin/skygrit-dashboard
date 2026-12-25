@@ -58,8 +58,8 @@ const Sidebar = ({ isCollapsed, toggleSidebar }: SidebarProps) => {
 
       {!isCollapsed && (
           <img
-            className="w-[114px] h-[39px]"
-            src="/assets/newLogo.svg"
+            className="w-[114px] h-[50px]"
+            src="/assets/RwandAir-Logo.webp"
             alt="logo"
           />
         )}
@@ -99,10 +99,10 @@ const Sidebar = ({ isCollapsed, toggleSidebar }: SidebarProps) => {
      <section className="mt-[165px] px-[24px]">
       <div className="p-2 flex flex-row gap-3 items-center">
        <div className="flex justify-center items-center p-3 w-[34px] h-[34px] rounded-full bg-[#0D47A1] text-white text-2xl font-bold">
-        AA
+        RA
        </div>
        <span>
-        <h2 className="text-[12px] font-medium text-white">Aero Airways</h2>
+        <h2 className="text-[12px] font-medium text-white">RwandAir</h2>
         <p className="text-[11px] text-[#93C5FD]">Admin Account</p>
        </span>
       </div>

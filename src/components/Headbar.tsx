@@ -5,9 +5,9 @@ interface HeadbarProps {
 }
 
 const Headbar = ({
-  firstname = "Aero",
+  firstname = "RwandAir",
   badgeNo = "9+",
-  fullname = "Aero Airways",
+  fullname = "RwandAir",
 }: HeadbarProps) => {
   return (
     <section>
@@ -29,7 +29,7 @@ const Headbar = ({
               </span>
             </div>
             <span className="flex justify-center items-center rounded-full bg-[#F5F8FF] w-[42px] h-[42px] text-[14px] font-semibold text-[#F9956B]">
-              AA
+              RA
             </span>
             <p className="text-[14px] font-bold text-[#302C1C]">{fullname}</p>
           </div>

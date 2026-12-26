@@ -1,4 +1,5 @@
-import { NavLink, useLocation } from "react-router-dom";
+import { NavLink } from "react-router-dom";
+// useLocation
 import Cookies from "js-cookie";
 import { useNavigate } from "react-router-dom";
 import homeIcon from "/assets/house-simple.svg";
@@ -42,13 +43,13 @@ const Sidebar = ({ isCollapsed, toggleSidebar }: SidebarProps) => {
  ];
 
 //  const [toggle, setToggle] = useState(false);
- const location = useLocation();
+//  const location = useLocation();
  const navigate = useNavigate();
 
  // Function to check if a route is active
- const isActive = (path: string) => {
-  return location.pathname === path || location.pathname.startsWith(path + "/");
- };
+//  const isActive = (path: string) => {
+//   return location.pathname === path || location.pathname.startsWith(path + "/");
+//  };
 
  
 return (

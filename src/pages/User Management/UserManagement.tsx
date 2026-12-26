@@ -22,7 +22,7 @@ const UserManagement = () => {
     <div>
       <div className="flex flex-row h-full ">
         <div className="flex flex-col w-full">
-          <section className="py-2 px-16 bg-white border-b-[1px] border-b-[#E5E7EB]">
+          <section className="py-2 px-10 bg-white border-b-[1px] border-b-[#E5E7EB]">
             <div className="flex flex-row justify-between items-center">
               <div>
                 <h2 className="text-2xl font-semibold">User Management</h2>

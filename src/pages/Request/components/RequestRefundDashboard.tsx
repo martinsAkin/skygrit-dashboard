@@ -9,7 +9,7 @@ const RequestRefundDashboard = () => {
   const categories = [
     "All",
     "Pending",
-    "In-Progress",
+    "In Progress",
     "Review",
     "Approved",
     "Declined",
@@ -91,7 +91,7 @@ const RequestRefundDashboard = () => {
               {headFields.map((field, index) => (
                 <th
                   key={index}
-                  className="p-3 text-left text-[10.5px] font-bold text-[#263238] border-b border-gray-200"
+                  className="p-3 text-left text-[10px] font-bold text-[#263238] border-b border-gray-200"
                 >
                   {field}
                 </th>
@@ -161,7 +161,7 @@ const RequestRefundDashboard = () => {
                       ? "bg-yellow-600"
                       : item.status === "Declined"
                       ? "bg-red-700"
-                      : item.status === "In-Progress"
+                      : item.status === "In Progress"
                       ? "bg-amber-500"
                       : "bg-black"
                   }`}>

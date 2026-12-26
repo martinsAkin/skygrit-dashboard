@@ -111,7 +111,7 @@
       "refundId": "-",
       "refundValue": "₦240,000",
       "businessUnit": "Commercial",
-      "status": "In-Progress",
+      "status": "In Progress",
       "actions": "View Details",
       "reqDate": "November 15, 2023",
       "bookingRefNo": "AC48721",
@@ -133,7 +133,7 @@
       "refundAmount": "-",
       "bankName": "Kuda MFB",
       "accountNumber": "011****445",
-      "reviewStatus": "In-Progress"
+      "reviewStatus": "In Progress"
     },
     {
       "id": "1005",
@@ -145,7 +145,7 @@
       "refundId": "-",
       "refundValue": "₦580,000",
       "businessUnit": "Non-Commercial",
-      "status": "In-Progress",
+      "status": "In Progress",
       "actions": "View Details",
       "reqDate": "November 15, 2023",
       "bookingRefNo": "AC48721",
@@ -167,7 +167,7 @@
       "refundAmount": "-",
       "bankName": "Kuda MFB",
       "accountNumber": "011****445",
-      "reviewStatus": "In-Progress"
+      "reviewStatus": "In Progress"
     },
     {
       "id": "1006",

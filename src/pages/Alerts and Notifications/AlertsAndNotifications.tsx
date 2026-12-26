@@ -21,7 +21,7 @@ const AlertsAndNotifications = () => {
   //     : data.filter((item) => item.status === category);
   return (
     <div className="w-full ">
-      <div className="px-6 flex flex-col gap-9">
+      <div className="px-9 flex flex-col gap-9">
         <div className="flex items-center justify-between">
           <div>
             <h2 className="text-2xl font-semibold text-gray-800">

@@ -5,7 +5,7 @@ const Request = () => {
   return (
     <div className=" flex flex-col h-screen ">
       {/* Title Section */}
-      <section className="py-2 px-16 mt-3">
+      <section className="py-2 px-10 mt-3">
         <div className="flex flex-row justify-between items-center">
           <div>
             <h2 className="text-2xl font-semibold">Refund and Cancellation</h2>
@@ -17,7 +17,7 @@ const Request = () => {
         </div>
       </section>
 
-      <section className="mt-6">
+      <section className="mt-6 px-8">
         <RequestRefundDashboard />
       </section>
     </div>

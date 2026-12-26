@@ -8,8 +8,8 @@ import DateRangePicker from "../../components/molecules/DateRangePicker";
 
 const Dashboard = () => {
   return (
-    <div className="w-[100%] px-4 ">
-      <div className="flex justify-between items-center py-2 px-12 ">
+    <div className="w-[100%] px-5">
+      <div className="flex justify-between items-center py-2 px-6">
         <ul className="list-none">
           <li className="text-2xl font-semibold">Dashboard</li>
           <li className="text-[13.5px] text-[#727372] font-medium">
@@ -20,7 +20,7 @@ const Dashboard = () => {
         <DateRangePicker />
       </div>
 
-      <div className="flex gap-6 mt-6">
+      <div className="flex gap-4 mt-6 px-5">
         <DashboardAnalytics
           analyticHeading="Total Refunds"
           value="1,284"
@@ -55,7 +55,7 @@ const Dashboard = () => {
         />
       </div>
 
-      <div className="flex gap-[2rem] mt-6">
+      <div className="flex gap-[2rem] mt-6 px-5">
         <RefundCancellationTrends />
 
         <section className="w-[35%] border-1 border-gray-300 p-4 rounded-md">
@@ -100,7 +100,9 @@ const Dashboard = () => {
           </div>
         </section>
       </div>
-      <PendingApproval />
+      <div className="px-5">
+        <PendingApproval />
+      </div>
     </div>
   );
 };

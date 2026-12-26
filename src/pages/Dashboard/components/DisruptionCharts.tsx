@@ -84,7 +84,7 @@ const DisruptionChart = () => {
     />
 
     <Bar
-     dataKey="inProgress"
+     dataKey="inprogress"
      name="In Progress"
      fill="#3B82F6"
      radius={[4, 4, 0, 0]}

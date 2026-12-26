@@ -56,7 +56,7 @@ const AuditTrail: React.FC = () => {
       {/* Header + Categories */}
       <section className=" bg-white border-b border-b-[#E5E7EB]">
         {/* Category Tabs */}
-        <section className="py-4 px-16 bg-white border-b border-b-gray-200">
+        <section className="py-4 px-10 bg-white border-b border-b-gray-200">
           <div className="flex flex-row justify-between items-center">
             <div>
               <h2 className="text-2xl font-semibold text-gray-800">

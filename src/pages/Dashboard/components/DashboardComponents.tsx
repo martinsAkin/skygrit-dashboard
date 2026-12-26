@@ -89,7 +89,7 @@ export const ActivityItems = ({
 
 export const PendingApproval = () => {
  return (
-  <section className="border border-gray-300  p-3.5 mt-3 rounded-md overflow-x-auto">
+  <section className="border border-gray-300 p-3.5 mt-3 rounded-md overflow-x-auto">
    <div className="flex justify-between items-center">
     <span className="text-2xl font-semibold text-[#121212] mb-3">
      Pending Approvals

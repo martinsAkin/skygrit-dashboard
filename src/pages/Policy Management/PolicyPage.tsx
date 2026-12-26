@@ -37,9 +37,9 @@ const PolicyPage: React.FC = () => {
 
   return (
     <div>
-      <main className="">
+      <main className="px-8">
         <section>
-          <div className="py-4 px-16 flex flex-row justify-between items-center">
+          <div className="py-4 px-2 flex flex-row justify-between items-center">
             <div>
               <h2 className="text-2xl font-semibold text-gray-800">
                 Policy Management

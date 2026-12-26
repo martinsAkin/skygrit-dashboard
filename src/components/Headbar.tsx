@@ -11,7 +11,7 @@ const Headbar = ({
 }: HeadbarProps) => {
   return (
     <section>
-      <nav className="py-2 px-16 border-b-[1px] border-b-[#E5E7EB]">
+      <nav className="py-2 px-10 border-b-[1px] border-b-[#E5E7EB]">
         <div className="flex flex-row justify-between items-center">
           <h2 className="text-[20px] text-[#374151] font-semibold cursor-pointer">
             Hi, {firstname}
